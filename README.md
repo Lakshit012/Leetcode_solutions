@@ -4,6 +4,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0041-first-missing-positive](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0041-first-missing-positive) |
 | [0055-jump-game](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0064-minimum-path-sum) |
@@ -227,6 +228,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0041-first-missing-positive](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/Lakshit012/Leetcode_solutions/tree/master/0383-ransom-note) |
