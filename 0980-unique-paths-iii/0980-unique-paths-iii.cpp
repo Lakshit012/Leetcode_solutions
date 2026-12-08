@@ -1,41 +1,32 @@
 class Solution {
 public:
-    int n,m;
-    int dfs(int row,int col,vector<vector<int>>&grid,int count,int countZero){
-        if(row<0 || col<0 || row>=n || col>=m || grid[row][col]==-1) return 0;
-        if(grid[row][col]==0) count++;
-         if(grid[row][col]==2){
-             if(count == countZero)
-        return 1;
-    else
-        return 0;
-         }
-        int temp=grid[row][col];
-        grid[row][col]=-1;
-        int up=dfs(row-1,col,grid,count,countZero);
-        int down=dfs(row+1,col,grid,count,countZero);
-        int right=dfs(row,col+1,grid,count,countZero);
-        int left=dfs(row,col-1,grid,count,countZero);
-        grid[row][col]=temp;
-        return up+ down+right+ left;
+    int count=0;
+    int solve(vector<vector<int>>&grid,int i,int j,int cnt){
+            if(i<0 || j<0 || i>=grid.size() || j>=grid[0].size()) return 0;
+            if(grid[i][j]==-1) return 0;
+            if(grid[i][j]=='#') return 0;
+            if(grid[i][j]==2 && cnt!=count+1) return 0;
+            if(grid[i][j]==2 && cnt==count+1) return 1;
+            int temp=grid[i][j];
+            grid[i][j]='#';
+            int up=solve(grid,i+1,j,cnt+1);
+            int down=solve(grid,i-1,j,cnt+1);
+            int right=solve(grid,i,j+1,cnt+1);
+            int left=solve(grid,i,j-1,cnt+1);
+            grid[i][j]=temp;
+            return up+down+left+right;
+
     }
     int uniquePathsIII(vector<vector<int>>& grid) {
-         n=grid.size();
-         m=grid[0].size();
-         int countZero=0;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                if(grid[i][j]==0) countZero++;
-            }
-        }
-        int ans=0;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
+        pair<int,int>start;
+        for(int i=0;i<grid.size();i++){
+            for(int j=0;j<grid[0].size();j++){
                 if(grid[i][j]==1){
-                    ans+=(dfs(i,j,grid,0,countZero));
+                    start={i,j};
                 }
+                if(grid[i][j]==0) count++;
             }
         }
-        return ans;
+        return solve(grid,start.first,start.second,0);
     }
 };
