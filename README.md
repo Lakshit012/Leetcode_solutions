@@ -311,6 +311,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3870-count-commas-in-range) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -437,6 +438,7 @@
 | [3360-stone-removal-game](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -489,6 +491,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
