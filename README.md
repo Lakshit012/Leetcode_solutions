@@ -82,6 +82,7 @@
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2140-solving-questions-with-brainpower](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2140-solving-questions-with-brainpower) |
@@ -261,6 +262,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1695-maximum-erasure-value) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
@@ -282,6 +284,7 @@
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1854-maximum-population-year](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Lakshit012/Leetcode_solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Math
 |  |
@@ -474,6 +477,7 @@
 | [1898-maximum-number-of-removable-characters](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1898-maximum-number-of-removable-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Lakshit012/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Lakshit012/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
